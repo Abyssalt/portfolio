@@ -5,6 +5,11 @@ export const skillGroups = [
     items: ['Java', 'C#', 'Kotlin', 'Python', 'SQL'],
   },
   {
+    key: 'web',
+    label: { fr: 'Web', en: 'Web' },
+    items: ['HTML', 'CSS', 'JavaScript', 'Vue.js'],
+  },
+  {
     key: 'backend',
     label: { fr: 'Back-end & mobile', en: 'Back-end & mobile' },
     items: ['ASP.NET Core', 'Spring Boot', 'Jetpack Compose', 'Room'],
@@ -12,11 +17,16 @@ export const skillGroups = [
   {
     key: 'databases',
     label: { fr: 'Bases de données', en: 'Databases' },
-    items: ['PostgreSQL', 'SQL Server', 'MySQL'],
+    items: ['PostgreSQL', 'SQL Server', 'MySQL', 'NoSQL'],
+  },
+  {
+    key: 'devops',
+    label: { fr: 'DevOps & infra', en: 'DevOps & infra' },
+    items: ['Docker', 'Docker Compose', 'Windows Server', 'IIS'],
   },
   {
     key: 'tools',
-    label: { fr: 'Infra & outils', en: 'Infra & tools' },
-    items: ['Windows Server', 'IIS', 'Docker', 'Docker Compose', 'Git', 'GitHub', 'GitLab'],
+    label: { fr: 'Outils', en: 'Tools' },
+    items: ['Git', 'GitHub', 'GitLab'],
   },
 ]

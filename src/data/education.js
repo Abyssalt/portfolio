@@ -8,7 +8,10 @@ export const education = [
     school: 'Haute École Robert Schuman',
     website: 'https://hers.be/formations/economique/bachelier-en-informatique/',
     logo: hersLogo,
-    degree: { fr: 'Bachelier en Informatique', en: "Bachelor's degree in Computer Science" },
+    degree: {
+      fr: "Bachelier en Informatique, orientation développement d'applications",
+      en: "Bachelor's degree in Computer Science, application development",
+    },
   },
   {
     id: 'pierrard-technicien',

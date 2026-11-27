@@ -97,4 +97,34 @@ export const projects = [
       en: ['Back-end and front-end development of the platform (Java / Spring Boot)'],
     },
   },
+  {
+    id: 'portfolio',
+    fileName: 'Portfolio.vue',
+    language: 'Vue',
+    status: ['deployed'],
+    stack: {
+      fr: ['Vue.js', 'JavaScript', 'HTML', 'CSS', 'Vite', 'GitHub'],
+      en: ['Vue.js', 'JavaScript', 'HTML', 'CSS', 'Vite', 'GitHub'],
+    },
+    link: 'https://github.com/Abyssalt/portfolio',
+    articleLink: '',
+    screenshots: [],
+    name: { fr: 'Portfolio', en: 'Portfolio' },
+    summary: {
+      fr: "Ce portfolio : un site web bilingue (français / anglais) présenté comme un éditeur de code, avec thème clair / sombre, développé en Vue.js et déployé sur GitHub Pages.",
+      en: 'This portfolio: a bilingual (French / English) website presented as a code editor, with a light / dark theme, built with Vue.js and deployed on GitHub Pages.',
+    },
+    tasks: {
+      fr: [
+        "Conception et développement complets du site (interface, contenu, responsive)",
+        'Contenu bilingue et thème clair / sombre',
+        "Déploiement automatisé sur GitHub Pages avec GitHub Actions à chaque push",
+      ],
+      en: [
+        'Complete design and development of the site (interface, content, responsive layout)',
+        'Bilingual content and light / dark theme',
+        'Automated deployment to GitHub Pages with GitHub Actions on every push',
+      ],
+    },
+  },
 ]
