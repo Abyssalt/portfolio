@@ -22,7 +22,7 @@ export const skillGroups = [
   {
     key: 'devops',
     label: { fr: 'DevOps & infra', en: 'DevOps & infra' },
-    items: ['Docker', 'Docker Compose', 'Windows Server', 'IIS'],
+    items: ['GitHub Actions', 'CI/CD', 'Docker', 'Docker Compose', 'Windows Server', 'IIS'],
   },
   {
     key: 'ai',

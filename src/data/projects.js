@@ -103,8 +103,8 @@ export const projects = [
     language: 'Vue',
     status: ['deployed'],
     stack: {
-      fr: ['Vue.js', 'JavaScript', 'HTML', 'CSS', 'Vite', 'GitHub'],
-      en: ['Vue.js', 'JavaScript', 'HTML', 'CSS', 'Vite', 'GitHub'],
+      fr: ['Vue.js', 'JavaScript', 'HTML', 'CSS', 'Vite', 'GitHub Actions'],
+      en: ['Vue.js', 'JavaScript', 'HTML', 'CSS', 'Vite', 'GitHub Actions'],
     },
     link: 'https://github.com/Abyssalt/portfolio',
     articleLink: '',
