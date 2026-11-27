@@ -25,6 +25,11 @@ export const skillGroups = [
     items: ['Docker', 'Docker Compose', 'Windows Server', 'IIS'],
   },
   {
+    key: 'ai',
+    label: { fr: 'IA & agents', en: 'AI & agents' },
+    items: ['Claude', 'Claude Code', 'Skills', 'Ollama', 'LLM'],
+  },
+  {
     key: 'tools',
     label: { fr: 'Outils', en: 'Tools' },
     items: ['Git', 'GitHub', 'GitLab'],

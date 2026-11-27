@@ -127,4 +127,34 @@ export const projects = [
       ],
     },
   },
+  {
+    id: 'discord-bot',
+    fileName: 'BotDiscord.py',
+    language: 'Python',
+    status: ['school'],
+    stack: {
+      fr: ['Python', 'Ollama', 'Discord'],
+      en: ['Python', 'Ollama', 'Discord'],
+    },
+    link: '',
+    articleLink: '',
+    screenshots: [],
+    name: { fr: 'Bot Discord et IA locale', en: 'Discord bot with a local AI' },
+    summary: {
+      fr: "Bot Discord s'appuyant sur un modèle de langage léger exécuté en local avec Ollama, capable de répondre aux questions sur le règlement général des études de l'école.",
+      en: "Discord bot backed by a lightweight language model running locally with Ollama, able to answer questions about the school's general study regulations.",
+    },
+    tasks: {
+      fr: [
+        "Téléchargement et exécution d'un modèle de langage léger en local avec Ollama",
+        "Deux agents au sein d'un même bot : un agent de redirection qui oriente les questions, et un agent spécialisé qui répond sur le règlement",
+        "Alimentation du second agent avec le règlement général des études de l'école, pour qu'il réponde à partir de ce document",
+      ],
+      en: [
+        'Downloaded and ran a lightweight language model locally with Ollama',
+        'Two agents inside a single bot: a routing agent that directs each question, and a specialised agent that answers about the regulations',
+        "Fed the second agent with the school's general study regulations so that it answers from that document",
+      ],
+    },
+  },
 ]

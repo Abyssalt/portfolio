@@ -144,11 +144,57 @@ function java(p, cls) {
   return lines
 }
 
+function python(p) {
+  const list = (name, items) => [
+    [N(name), P(' = [')],
+    ...items.map((x) => [ind(1), S(x), P(',')]),
+    [P(']')],
+  ]
+  const status = p.statuses.map((s) => s.label).join(' · ')
+  const lines = [
+    [C('"""')],
+    [C(`${p.name} · ${status}`)],
+    [],
+    [C(p.summary)],
+    [C('"""')],
+    [],
+    ...list('STACK', p.stack),
+    [],
+    ...list('TASKS', p.tasks),
+  ]
+  const ls = links(p, (n, v) => [N(n.toUpperCase()), P(' = '), S(v)])
+  if (ls.length) lines.push([], ...ls.map((l) => l.slice(1)))
+  return lines
+}
+
+function vue(p) {
+  const list = (name, items) => [
+    [ind(1), K('const'), sp, N(name), P(' = [')],
+    ...items.map((x) => [ind(2), S(x), P(',')]),
+    [ind(1), P(']')],
+  ]
+  const status = p.statuses.map((s) => s.label).join(' · ')
+  const lines = [
+    [P('<'), K('script'), sp, N('setup'), P('>')],
+    [ind(1), C(`// ${p.name} · ${status}`)],
+    [ind(1), C(`// ${p.summary}`)],
+    ...list('stack', p.stack),
+    [],
+    ...list('tasks', p.tasks),
+  ]
+  const ls = links(p, (n, v) => [K('const'), sp, N(n), P(' = '), S(v)])
+  if (ls.length) lines.push([], ...ls)
+  lines.push([P('</'), K('script'), P('>')])
+  return lines
+}
+
 function projectSource(p) {
   const cls = p.fileName.replace(/\.[^.]+$/, '')
   const ext = p.fileName.split('.').pop()
   if (ext === 'kt') return kotlin(p, cls)
   if (ext === 'cs') return csharp(p, cls)
+  if (ext === 'py') return python(p)
+  if (ext === 'vue') return vue(p)
   return java(p, cls)
 }
 

@@ -12,7 +12,7 @@ export const GITHUB_PROFILE = 'https://github.com/Abyssalt'
 export const GITHUB_REPO = 'https://github.com/Abyssalt/portfolio'
 export const EMAIL = 'melvynpauldev@proton.me'
 
-const LANG_BY_ICON = { md: 'Markdown', json: 'JSON', kt: 'Kotlin', cs: 'C#', java: 'Java', pdf: 'PDF' }
+const LANG_BY_ICON = { md: 'Markdown', json: 'JSON', kt: 'Kotlin', cs: 'C#', java: 'Java', py: 'Python', vue: 'Vue', pdf: 'PDF' }
 
 function iconOf(fileName) {
   const ext = fileName.split('.').pop()

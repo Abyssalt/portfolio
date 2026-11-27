@@ -9,6 +9,8 @@ const GLYPHS = {
   kt: ['Kt', '#a97bff'],
   cs: ['C#', '#68c06a'],
   java: ['Jv', '#f08a24'],
+  py: ['Py', '#3b8eea'],
+  vue: ['V', '#42b883'],
   pdf: ['PDF', '#e5534b'],
   file: ['•', '#8b8fa3'],
 }
