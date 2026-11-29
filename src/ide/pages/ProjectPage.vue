@@ -112,7 +112,7 @@ function openShot(index) {
 
 .head { display: flex; align-items: center; gap: 14px; }
 .title { display: flex; flex-direction: column; gap: 5px; min-width: 0; }
-.title h3 { font-size: 24px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.15; }
+.title h3 { margin: 0; font-size: 24px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.15; }
 
 .meta {
   display: flex;
